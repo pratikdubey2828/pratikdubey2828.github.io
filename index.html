@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pratik Dubey | Telephony & Backend Developer</title>
+<meta name="description" content="Explore Pratik Dubey's SIP testing application, Asterisk IVR flows and Linux automation work in Mumbai.">
+<link rel="icon" type="image/svg+xml" href="/icon.svg">
+<link rel="canonical" href="https://pratikdubey2828.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://pratikdubey2828.github.io/">
+<meta property="og:title" content="Pratik Dubey | Telephony &amp; Backend Developer">
+<meta property="og:description" content="Try a SIP trunk test, explore an Asterisk IVR menu and run a sample Linux health check.">
+<meta property="og:image" content="https://pratikdubey2828.github.io/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Pratik Dubey, Telephony and Backend Developer">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="style.css"><script defer src="demo.js"></script><script defer src="avatar.js"></script></head>
+<body id="top">
+<header><a class="logo" href="#top">PD<span>.</span></a><nav><a href="#projects">Projects</a><a href="#about">About</a><a href="#skills">Skills</a></nav><a class="outline" href="#contact">Contact</a></header>
+<main><section class="hero">
+<div><small>Telephony &amp; backend developer</small><h1>Pratik<br>Dubey<span>.</span></h1>
+<p>I build tools that test phone lines, route calls and help teams see what happened on each call.</p>
+<div class="actions"><a class="btn" href="#projects">Explore projects</a><a class="link" href="https://www.linkedin.com/in/pratik-dubey-999282252/">LinkedIn</a></div></div>
+<div class="art"><div class="orbit"></div><div class="orbit inner"></div><div class="face"><img src="pratik.png" fetchpriority="high" alt="Pratik Dubey in a teal shirt and headphones, illustrated portrait"></div><canvas id="avatar" role="img" aria-label="Animated developer wearing headphones and typing at a laptop" hidden></canvas>
+<b class="code">&lt;/&gt;</b><b class="audio" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></b>
+<button id="mode" hidden>Try 3D avatar</button><button id="motion" aria-label="Pause animation" title="Pause animation">Ⅱ</button></div>
+</section>
+<section id="projects"><small>Selected work</small><h2>Projects <span>in motion.</span></h2>
+<div class="showcase">
+<article class="sip"><div class="copy"><em>Node.js &nbsp; / &nbsp; SIP &nbsp; / &nbsp; IVR</em><h3>One-click <br>SIP testing</h3><p>My web app tests every configured SIP trunk at once. An IVR prompt identifies each line, and the app logs every call for review.</p>
+<button id="run">Run test</button><output id="report" aria-live="polite">Simulation only. No real calls.</output></div>
+<div class="network">
+<svg viewBox="0 0 460 222" aria-hidden="true">
+<defs>
+<linearGradient id="lid" x2="1" y2="1"><stop stop-color="#5df6d9"/><stop offset=".45" stop-color="#257c93"/><stop offset="1" stop-color="#4d3088"/></linearGradient>
+<linearGradient id="edge"><stop stop-color="#202854"/><stop offset=".5" stop-color="#373689"/><stop offset="1" stop-color="#0c1430"/></linearGradient>
+<g id="rack"><path d="M142 53v17q0 5 7 9l72 37q9 5 18 0l72-37q7-4 7-9V53" fill="url(#edge)" stroke="#a999ff"/><path d="M149 45L220 9Q230 4 240 9L311 45Q325 53 311 61L240 97Q230 102 220 97L149 61Q135 53 149 45" fill="url(#lid)" stroke="#8cfaef" stroke-width="1.5"/><path d="M160 75l28 14m92-10 4-2m3-2 4-2m3-2 4-2" stroke="#8ffff3" stroke-width="3" stroke-linecap="round"/></g>
+<path id="wire" d="M230 148V214M221 134L164 163H93Q75 163 75 181V214M239 134L296 163H367Q385 163 385 181V214"/>
+</defs>
+<g fill="none" stroke-width="2"><use href="#wire" stroke="#346079"/><use href="#wire" stroke="#69ffde" class="pulse"/></g>
+<g class="machine"><use href="#rack" y="48"/><use href="#rack" y="24"/><use href="#rack"/><path d="M197 53H208L214 44L222 63L231 32L240 71L248 47L254 53H264" fill="none" stroke="#ddfff6" stroke-linejoin="round" stroke-width="5"/></g>
+<g fill="#86ffe0"><circle cx="75" cy="214" r="4"/><circle cx="230" cy="214" r="4"/><circle cx="385" cy="214" r="4"/></g></svg>
+<div id="calls"></div></div></article>
+<article class="ivr"><em>Asterisk / PHP / AGI</em><h3>IVR call routing</h3><p>I wrote dialplans and PHP scripts that route callers to the team they choose. Try this sample menu.</p>
+<div class="panel"><div class="wave" aria-hidden="true"></div><div class="choices"><button data-route="Sales"><kbd>1</kbd> Sales</button><button data-route="Support"><kbd>2</kbd> Support</button></div><output id="route" aria-live="polite">Waiting for keypad input</output></div></article>
+<article class="linux"><em>Linux / Shell</em><h3>Linux automation</h3><p>I turned repetitive server checks into reusable shell scripts. Run a sample disk and uptime check below.</p>
+<div class="panel terminal"><div class="bar"><b></b>health-check.sh<button id="shell">Run demo</button></div><pre><span>$</span> df -h /
+<span>$</span> uptime</pre><output id="consoleOut" aria-live="polite">Sample terminal</output></div></article>
+</div></section>
+<section id="about"><div><small>About me</small><h2>Behind the <span>call.</span></h2>
+<p>I'm Pratik, a Mumbai-based telephony and backend developer currently working at eDAS. I build web applications with Node.js and write AGI scripts in PHP. I also develop custom Asterisk dialplans and IVR systems.</p><p>I work on what happens between dialling a number and reaching a person, from IVR menus and routing rules to the records a team uses to trace a dropped call.</p></div>
+<figure><svg viewBox="0 0 500 270" aria-hidden="true">
+<defs><linearGradient id="sun" x2="0" y2="1"><stop stop-color="#ffa99d"/><stop offset=".58" stop-color="#c47ef5"/><stop offset="1" stop-color="#44269d"/></linearGradient><pattern id="lights" width="9" height="12" patternUnits="userSpaceOnUse"><rect x="2" width="2" height="4" fill="#d9bbfc" opacity=".6"/></pattern></defs>
+<circle cx="303" cy="137" r="100" fill="url(#sun)"/>
+<g id="city"></g>
+<g fill="none" stroke="#bbadff" stroke-width="1"><path d="M0 204L137 69L284 204L375 124L499 204M50 204L137 69L231 204M98 204L137 69L183 204M316 204L375 124L444 204M344 204L375 124L407 204"/><path d="M124 220L137 55L151 220M368 220L375 113L383 220" stroke-width="5"/><path d="M0 201Q260 208 500 201" stroke="#63eedf" stroke-width="4"/></g>
+<g id="water"></g></svg><figcaption>Mumbai, India <time id="clock"></time></figcaption></figure></section>
+<section id="skills"><small>Technical skills</small><h2>My <span>toolkit.</span></h2><div class="stack">
+<div><svg viewBox="0 0 48 48"><path d="M4 24H11L16 10L24 39L32 6L37 24H44"/></svg><h3>Telephony</h3><p>Asterisk, VICIdial, SIP, VoIP, PRI, IVR</p></div>
+<div><svg viewBox="0 0 48 48"><path d="M14 12L3 24L14 36M34 12L45 24L34 36M29 5L19 43"/></svg><h3>Development</h3><p>JavaScript, Node.js, Express, PHP, AGI, Python (basic)</p></div>
+<div><svg viewBox="0 0 48 48"><ellipse cx="24" cy="10" rx="17" ry="6"/><path d="M7 10V37C7 45 41 45 41 37V10M7 23C7 31 41 31 41 23"/></svg><h3>Systems &amp; data</h3><p>Linux, SSH, shell scripting, MySQL</p></div></div></section>
+<section id="contact"><div><small>Contact</small><h2>Let’s talk<span>.</span></h2><p>Have a telephony project or a backend role in mind?</p><a class="btn" href="https://www.linkedin.com/in/pratik-dubey-999282252/">Connect on LinkedIn</a></div><div class="rings" aria-hidden="true"></div></section></main>
+<footer>Pratik Dubey · Mumbai, India <a href="#top">Back to top</a></footer></body></html>
+
